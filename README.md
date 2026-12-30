@@ -22,3 +22,9 @@ Code original sous licence MIT. Voir THIRD_PARTY.txt pour les bibliothèques. Le
 
 https://code.google.com/archive/p/l-echo/
 https://storage.googleapis.com/google-code-archive-source/v2/code.google.com/l-echo/source-archive.zip
+
+## Les mondes repliés (prototype)
+
+**Jouer : https://filippi.github.io/twist/mondes/**
+
+Cinq énigmes avec Fil, un personnage d’un seul trait. On replie le même niveau en plan, anneau, ruban de Möbius, sphère ou tore ; la lumière est une radiosité calculée dans le navigateur. Sources dans `mondes/` ; `node mondes/solve.test.mjs` vérifie que chaque niveau ne s’ouvre que de la façon prévue.
